@@ -1,5 +1,5 @@
 {
-  "workshop.frostedheart.title": "Workshop",
+  "workshop.frostedheart.title": "General Workshop",
   "workshop.frostedheart.apply": "Apply",
   "workshop.frostedheart.invalid_limit": "Use a nonnegative integer, or -1 / ∞ for unlimited",
   "workshop.frostedheart.status": "Pattern %s · Threads %s · Work %s",

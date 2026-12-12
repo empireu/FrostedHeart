@@ -11,9 +11,9 @@
   "key.frostedheart.rifle_low_ready": "Toggle Rifle Low Ready",
   "key.frostedheart.firearm_greybox_replenish": "Reload / Check Rifle Ammunition",
   "subtitle.frostedheart.rifle_shot": "Bolt-action rifle fires",
-  "subtitle.frostedheart.rifle_cycle": "Rifle bolt cycles",
-  "hud.frostedheart.firearm.chamber_loaded": "Chamber: 1   Store: %s",
-  "hud.frostedheart.firearm.chamber_empty": "Chamber: 0   Store: %s",
-  "hud.frostedheart.firearm.no_magazine_loaded": "Chamber: 1   No magazine",
-  "hud.frostedheart.firearm.no_magazine_empty": "Chamber: 0   No magazine"
+  "subtitle.frostedheart.rifle_cycle": "Bolt-Action Rifle cycles",
+  "hud.frostedheart.firearm.chamber_loaded": "Chamber: 1 · Magazine: %s",
+  "hud.frostedheart.firearm.chamber_empty": "Chamber: 0 · Magazine: %s",
+  "hud.frostedheart.firearm.no_magazine_loaded": "Chamber: 1 No magazine",
+  "hud.frostedheart.firearm.no_magazine_empty": "Chamber: 0 No magazine"
 }

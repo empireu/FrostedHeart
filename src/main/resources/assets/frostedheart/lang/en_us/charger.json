@@ -1,7 +1,7 @@
 {
   "tooltip.frostedheart.charger.dock_supply": "Dock in a Steam Charger to recharge.",
-  "tooltip.frostedheart.charger.dock_occupied": "Steam equipment docked. Collect with an empty main hand.",
-  "tooltip.frostedheart.charger.dock_ready": "Steam equipment fully charged. Collect with an empty main hand.",
-  "message.frostedheart.charger.dock_inserted": "Steam equipment docked. It charges while supplied. Collect with an empty main hand.",
-  "message.frostedheart.charger.dock_busy": "The charger is occupied. Collect the item with an empty main hand."
+  "tooltip.frostedheart.charger.dock_occupied": "Steam equipment docked. Right-click with an empty main hand to collect.",
+  "tooltip.frostedheart.charger.dock_ready": "Steam equipment fully charged. Right-click with an empty main hand to collect.",
+  "message.frostedheart.charger.dock_inserted": "Steam equipment docked. Recharges while heat is supplied. Right-click with an empty main hand to collect.",
+  "message.frostedheart.charger.dock_busy": "The charger is occupied. Right-click with an empty main hand to collect."
 }

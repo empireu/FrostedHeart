@@ -23,5 +23,5 @@
   "gui.frostedheart.warehouse_interface.transport.current_rate_minute": "Actual rate: %s items a minute",
   "gui.frostedheart.warehouse_interface.transport.reserved": "Transport reserved: %s",
   "gui.frostedheart.warehouse_interface.transport.town_capacity": "Town transport: %s available / %s total",
-  "message.frostedheart.warehouse_interface.transport.new_endpoint_rejected": "Insufficient transport capacity; interface added at rate 0"
+  "message.frostedheart.warehouse_interface.transport.new_endpoint_rejected": "Not enough transport capacity; the interface rate is set to 0."
 }

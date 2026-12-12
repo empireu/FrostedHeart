@@ -2,5 +2,5 @@
   "block.frostedheart.blacksmith": "Blacksmith",
   "gui.frostedheart.town_manager.building.BlacksmithBuilding": "Blacksmith",
   "gui.frostedheart.board.doc_mark.BlacksmithBuilding": "B",
-  "gui.frostedheart.blacksmith.staffing": "Workers %s / seats %s"
+  "gui.frostedheart.blacksmith.staffing": "On duty %s / worker slots %s"
 }
